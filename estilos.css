@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+}
+.contenedor {
+    width: 400px;
+    margin: 50px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+input {
+    width: 65%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+button {
+    padding: 10px;
+    background-color: #AD2205;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#mensaje {
+    color: red;
+}
+#lista {
+    padding: 0;
+    list-style: none;
+}
+.pendiente {
+    background-color: #e8eef8;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-left: 4px solid darkblue;
+    border-radius: 5px;
+}
